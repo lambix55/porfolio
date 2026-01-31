@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Benjamin Lambiasse - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased">
+    <header class="bg-white shadow">
+      <div class="max-w-4xl mx-auto px-6 py-6 flex items-center justify-between">
+        <h1 class="text-xl font-semibold">Benjamin Lambiasse</h1>
+        <nav class="space-x-4 text-sm">
+          <a href="#home" class="text-slate-600 hover:text-slate-900">Home</a>
+          <a href="#projects" class="text-slate-600 hover:text-slate-900">Proyectos</a>
+          <a href="#contact" class="text-slate-600 hover:text-slate-900">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+      <!-- Home -->
+      <section id="home" class="mb-16">
+        <div class="bg-gradient-to-r from-indigo-600 to-cyan-500 rounded-lg p-8 text-white shadow-lg">
+          <h2 class="text-3xl sm:text-4xl font-bold">Hola, soy Benjamin Lambiasse</h2>
+          <p class="mt-4 text-lg sm:text-xl">Desarrollador Junior enfocado en construir aplicaciones web limpias y accesibles. Me especializo en JavaScript, HTML, CSS y disfruto aprender nuevas tecnologías y buenas prácticas de desarrollo.</p>
+          <div class="mt-6 flex gap-3">
+            <a href="#projects" class="inline-block bg-white text-indigo-600 px-4 py-2 rounded shadow hover:opacity-90">Ver proyectos</a>
+            <a href="#contact" class="inline-block border border-white text-white px-4 py-2 rounded hover:bg-white/20">Contactarme</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="mb-16">
+        <h3 class="text-2xl font-semibold mb-6">Proyectos</h3>
+        <div class="grid gap-6 sm:grid-cols-2">
+
+          <article class="bg-white rounded-lg shadow p-5">
+            <h4 class="font-semibold">Portfolio SPA</h4>
+            <p class="mt-2 text-sm text-slate-600">Single Page App construida con HTML, CSS (Tailwind) y JavaScript para mostrar proyectos y contacto.</p>
+            <div class="mt-4">
+              <a href="https://example.com/project-portfolio" target="_blank" rel="noopener noreferrer" class="inline-block bg-indigo-600 text-white px-3 py-2 rounded">Ver proyecto</a>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-lg shadow p-5">
+            <h4 class="font-semibold">ToDo App</h4>
+            <p class="mt-2 text-sm text-slate-600">Aplicación de tareas con almacenamiento local y UI responsiva.</p>
+            <div class="mt-4">
+              <a href="https://example.com/project-todo" target="_blank" rel="noopener noreferrer" class="inline-block bg-indigo-600 text-white px-3 py-2 rounded">Ver proyecto</a>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-lg shadow p-5">
+            <h4 class="font-semibold">Blog estático</h4>
+            <p class="mt-2 text-sm text-slate-600">Sitio de blog estático con plantillas simples y diseño accesible.</p>
+            <div class="mt-4">
+              <a href="https://example.com/project-blog" target="_blank" rel="noopener noreferrer" class="inline-block bg-indigo-600 text-white px-3 py-2 rounded">Ver proyecto</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="mb-8">
+        <h3 class="text-2xl font-semibold mb-4">Contacto</h3>
+        <p class="text-sm text-slate-600 mb-4">¿Quieres hablar sobre un proyecto o una oportunidad? Escríbeme.</p>
+
+        <div class="bg-white rounded-lg p-6 shadow">
+          <form action="mailto:benjamin.lambiasse@example.com" method="post" enctype="text/plain" class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700">Nombre</label>
+              <input name="name" required class="mt-1 block w-full rounded border-slate-200 shadow-sm focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700">Correo</label>
+              <input type="email" name="email" required class="mt-1 block w-full rounded border-slate-200 shadow-sm focus:ring-indigo-500 focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700">Mensaje</label>
+              <textarea name="message" rows="4" required class="mt-1 block w-full rounded border-slate-200 shadow-sm focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="submit" class="bg-indigo-600 text-white px-4 py-2 rounded">Enviar</button>
+              <a href="mailto:benjamin.lambiasse@example.com" class="text-sm text-indigo-600 hover:underline">O envíame un correo directo</a>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-white border-t">
+      <div class="max-w-4xl mx-auto px-6 py-6 text-sm text-slate-500">© 2026 Benjamin Lambiasse — Desarrollador Junior</div>
+    </footer>
+  </body>
+</html>
